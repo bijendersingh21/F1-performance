@@ -1,4 +1,4 @@
-"""Production FastAPI application for F1 Performance Intelligence."""
+"""Production FastAPI application for F1 Performance."""
 
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ FRONTEND_DIST_DIR = PROJECT_ROOT / "frontend" / "dist"
 
 def create_app() -> FastAPI:
     app = FastAPI(
-        title="F1 Performance Intelligence API",
+        title="F1 Performance API",
         version="1.0.0",
         description="Reproducible descriptive Formula 1 analytics engine (2022-2026).",
         docs_url="/api/docs",

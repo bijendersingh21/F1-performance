@@ -1,4 +1,4 @@
-# F1 Performance Intelligence (`f1pi`)
+# F1 Performance (`f1pi`)
 
 Production-ready Formula 1 analytical platform (2022–2026) combining a reproducible SQLite/OpenF1 data engine, FastAPI backend, and TypeScript + React + Tailwind v4 frontend.
 

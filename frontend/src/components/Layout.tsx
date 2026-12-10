@@ -67,7 +67,7 @@ export const Layout: React.FC<LayoutProps> = ({ season, onSeasonChange, children
   }, [light]);
 
   const baseRoute = "/" + (location.pathname.split("/")[1] || "");
-  const pageTitle = TITLES[baseRoute] || "F1 PERFORMANCE INTELLIGENCE";
+  const pageTitle = TITLES[baseRoute] || "F1 PERFORMANCE";
   const era = season === 2026 ? "regs_2026" : "ground_effect_2022_2025";
 
   return (
@@ -82,7 +82,7 @@ export const Layout: React.FC<LayoutProps> = ({ season, onSeasonChange, children
           <NavLink to="/" className="flex items-center gap-3 px-2 py-2 mb-4">
             <div className="h-9 w-9 rounded-full bg-[var(--f1-red)] flex items-center justify-center shrink-0 shadow-md">
               <span className="font-display font-extrabold text-white text-sm tracking-tighter">
-                F1PI
+                F1P
               </span>
             </div>
             {!folded && (
@@ -91,7 +91,7 @@ export const Layout: React.FC<LayoutProps> = ({ season, onSeasonChange, children
                   F1 Performance
                 </div>
                 <div className="text-[10px] uppercase tracking-widest text-[var(--muted-fg)]">
-                  Intelligence
+                  2022–2026 Analytics
                 </div>
               </div>
             )}
@@ -134,7 +134,7 @@ export const Layout: React.FC<LayoutProps> = ({ season, onSeasonChange, children
         <header className="shell-surface rounded-[22px] px-4 py-3 flex flex-wrap items-center justify-between gap-3 sticky top-3 z-20">
           <div className="flex items-center gap-3 flex-wrap">
             <div className="md:hidden h-8 w-8 rounded-full bg-[var(--f1-red)] flex items-center justify-center text-white font-display font-bold text-xs">
-              F1PI
+              F1P
             </div>
             <h1 className="font-display text-xl sm:text-2xl font-extrabold uppercase text-[var(--heading)]">
               {pageTitle}
@@ -174,7 +174,7 @@ export const Layout: React.FC<LayoutProps> = ({ season, onSeasonChange, children
 
         <footer className="text-xs text-[var(--muted-fg)] flex flex-wrap items-center justify-between gap-2 px-2 py-3 border-t border-[var(--border)]">
           <span>
-            F1 Performance Intelligence · Descriptive Analytics (2022–2026) · No forecasts or overall driver ratings
+            F1 Performance · Descriptive Analytics (2022–2026) · No forecasts or overall driver ratings
           </span>
           <span className="font-mono-tabular">
             Sprint excluded · &gt;=15 shared starts rule · Era-isolated

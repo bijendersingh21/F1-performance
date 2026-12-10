@@ -94,11 +94,11 @@ def test_api_constructors_drivers_h2h_and_pit_tyres() -> None:
 def test_spa_static_serving() -> None:
     root = client.get("/")
     assert root.status_code == 200
-    assert "F1 Performance Intelligence" in root.text
+    assert "F1 Performance" in root.text
 
     spa_route = client.get("/teammates")
     assert spa_route.status_code == 200
-    assert "F1 Performance Intelligence" in spa_route.text
+    assert "F1 Performance" in spa_route.text
 
 
 def test_telemetry_tmp_fallback(tmp_path, monkeypatch) -> None:

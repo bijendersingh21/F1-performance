@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: f1-performance-intelligence
+    name: f1-performance
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
