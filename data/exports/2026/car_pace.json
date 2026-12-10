@@ -1,0 +1,222 @@
+[
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "mercedes",
+    "constructor_name": "Mercedes",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.894,
+    "race_pace_score": 0.82,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "ferrari",
+    "constructor_name": "Ferrari",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.8156,
+    "race_pace_score": 0.7614,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "mclaren",
+    "constructor_name": "McLaren",
+    "races_entered": 22,
+    "car_starts": 43,
+    "quali_pace_score": 0.7821,
+    "race_pace_score": 0.7408,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "red_bull",
+    "constructor_name": "Red Bull",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.749,
+    "race_pace_score": 0.7014,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "rb",
+    "constructor_name": "RB F1 Team",
+    "races_entered": 23,
+    "car_starts": 45,
+    "quali_pace_score": 0.5227,
+    "race_pace_score": 0.5235,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "alpine",
+    "constructor_name": "Alpine F1 Team",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.4839,
+    "race_pace_score": 0.482,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "audi",
+    "constructor_name": "Audi",
+    "races_entered": 23,
+    "car_starts": 44,
+    "quali_pace_score": 0.4328,
+    "race_pace_score": 0.4522,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "haas",
+    "constructor_name": "Haas F1 Team",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.3283,
+    "race_pace_score": 0.3735,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "williams",
+    "constructor_name": "Williams",
+    "races_entered": 23,
+    "car_starts": 44,
+    "quali_pace_score": 0.28,
+    "race_pace_score": 0.3233,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "aston_martin",
+    "constructor_name": "Aston Martin",
+    "races_entered": 23,
+    "car_starts": 46,
+    "quali_pace_score": 0.1174,
+    "race_pace_score": 0.1765,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "constructor_id": "cadillac",
+    "constructor_name": "Cadillac F1 Team",
+    "races_entered": 23,
+    "car_starts": 45,
+    "quali_pace_score": 0.0746,
+    "race_pace_score": 0.1666,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (regs_2026). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  }
+]

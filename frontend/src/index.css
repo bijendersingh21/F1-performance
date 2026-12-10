@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --bg: hsl(240 11% 3.5%);
+  --card: hsl(240 9% 6.5%);
+  --raised: hsl(240 8% 9.8%);
+  --muted: hsl(240 7% 11%);
+  --border: hsl(240 6% 15%);
+  --fg: hsl(225 20% 96.1%);
+  --heading: hsl(5 100% 95.3%);
+  --ink-2: hsl(232 10% 83.9%);
+  --muted-fg: hsl(240 6% 64%);
+  --f1-red: hsl(2 100% 44.1%);
+  --gain: hsl(142 71% 45%);
+  --loss: hsl(0 84% 62%);
+  --fastest: hsl(271 91% 68%);
+  --hold: hsl(240 6% 39%);
+  --gold: hsl(45 93% 47%);
+  --silver: hsl(0 0% 75%);
+  --bronze: hsl(30 60% 40%);
+  --shell-shadow: 0 0 0 1px hsl(240 6% 15%), 0 12px 32px rgba(0, 0, 0, 0.55);
+  --font-display: "Saira Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Saira", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html.light {
+  --bg: hsl(240 11% 96.5%);
+  --card: hsl(0 0% 100%);
+  --raised: hsl(0 0% 100%);
+  --muted: hsl(240 8% 93%);
+  --border: hsl(240 8% 87%);
+  --fg: hsl(240 20% 7%);
+  --heading: hsl(3 92% 15.1%);
+  --ink-2: hsl(240 10% 25%);
+  --muted-fg: hsl(240 6% 44%);
+  --shell-shadow: 0 0 0 1px hsl(240 8% 87%), 0 10px 26px rgba(0, 0, 0, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.shell-surface {
+  background-color: var(--raised);
+  box-shadow: var(--shell-shadow);
+}
+
+.card-surface {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+}
+
+.f1-stripe-corner {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--f1-red),
+    var(--f1-red) 12px,
+    transparent 12px,
+    transparent 22px
+  );
+  opacity: 0.22;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 9999px;
+}

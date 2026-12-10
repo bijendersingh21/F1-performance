@@ -1,0 +1,1657 @@
+{
+  "season": 2026,
+  "era": "regs_2026",
+  "limit": "No overall driver rating; ratings are analytical results, not objective truth.",
+  "drivers": [
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 3.09,
+        "unit": "mean_grid_pos",
+        "range_low": 1.77,
+        "range_high": 4.41,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.7148,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.5869,
+        "range_high": 0.8427,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.06,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 16,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.14,
+        "unit": "net_positions_gained",
+        "range_low": -1.19,
+        "range_high": 3.46,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.768,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.4,
+        "range_high": 1.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.0755,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.2623,
+        "range_high": 0.4133,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 5.18,
+        "unit": "mean_grid_pos",
+        "range_low": 3.69,
+        "range_high": 6.68,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.5583,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.4174,
+        "range_high": 0.6991,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 6.95,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 3.05,
+        "unit": "net_positions_gained",
+        "range_low": 0.7,
+        "range_high": 5.41,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.544,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 1.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.111,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.4737,
+        "range_high": 0.6957,
+        "sample_size": 16,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 3.3,
+        "unit": "mean_grid_pos",
+        "range_low": 2.39,
+        "range_high": 4.22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.4522,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.3136,
+        "range_high": 0.5908,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 6.24,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.45,
+        "unit": "net_positions_gained",
+        "range_low": -1.96,
+        "range_high": 1.06,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.312,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.0755,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.4133,
+        "range_high": 0.2623,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 5.0,
+        "unit": "mean_grid_pos",
+        "range_low": 3.85,
+        "range_high": 6.15,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.4452,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.3539,
+        "range_high": 0.5365,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.12,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.91,
+        "unit": "net_positions_gained",
+        "range_low": -0.28,
+        "range_high": 2.1,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.44,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.08,
+        "range_high": 0.72,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.095,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.1081,
+        "range_high": 0.2982,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "starts": 22,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 4.64,
+        "unit": "mean_grid_pos",
+        "range_low": 3.64,
+        "range_high": 5.63,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.4564,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.3291,
+        "range_high": 0.5836,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 5.5,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 19,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.79,
+        "unit": "net_positions_gained",
+        "range_low": -0.22,
+        "range_high": 1.8,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.56,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 1.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.2799,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.5988,
+        "range_high": 0.0391,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 4.78,
+        "unit": "mean_grid_pos",
+        "range_low": 3.76,
+        "range_high": 5.81,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.3965,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.2854,
+        "range_high": 0.5076,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 5.24,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.2,
+        "unit": "net_positions_gained",
+        "range_low": -0.97,
+        "range_high": 1.37,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.336,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.16,
+        "range_high": 0.48,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.095,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.2982,
+        "range_high": 0.1081,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "starts": 21,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 6.33,
+        "unit": "mean_grid_pos",
+        "range_low": 5.27,
+        "range_high": 7.4,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.341,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.2376,
+        "range_high": 0.4443,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.52,
+        "unit": "finish_pos_std",
+        "range_low": 2,
+        "range_high": 20,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.7,
+        "unit": "net_positions_gained",
+        "range_low": -1.36,
+        "range_high": 2.76,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.312,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.2799,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.0391,
+        "range_high": 0.5988,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "starts": 20,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 7.4,
+        "unit": "mean_grid_pos",
+        "range_low": 4.99,
+        "range_high": 9.81,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.26,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.1698,
+        "range_high": 0.3502,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 5.28,
+        "unit": "finish_pos_std",
+        "range_low": 3,
+        "range_high": 22,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.67,
+        "unit": "net_positions_gained",
+        "range_low": -2.08,
+        "range_high": 3.41,
+        "sample_size": 18,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.35,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.111,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.6957,
+        "range_high": 0.4737,
+        "sample_size": 16,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 10.65,
+        "unit": "mean_grid_pos",
+        "range_low": 9.3,
+        "range_high": 12.01,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.1461,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0942,
+        "range_high": 0.1979,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.58,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.73,
+        "unit": "net_positions_gained",
+        "range_low": -0.32,
+        "range_high": 3.78,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.192,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.24,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.2956,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.9206,
+        "range_high": 0.3293,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 10.48,
+        "unit": "mean_grid_pos",
+        "range_low": 9.07,
+        "range_high": 11.88,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0904,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0394,
+        "range_high": 0.1415,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.13,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 21,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.19,
+        "unit": "net_positions_gained",
+        "range_low": -1.53,
+        "range_high": 1.91,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.04,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.16,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.3747,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.5974,
+        "range_high": -0.152,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "arvid_lindblad",
+      "driver_name": "Arvid Lindblad",
+      "starts": 22,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 10.77,
+        "unit": "mean_grid_pos",
+        "range_low": 9.54,
+        "range_high": 12.01,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0673,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0272,
+        "range_high": 0.1074,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.76,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 22,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.94,
+        "unit": "net_positions_gained",
+        "range_low": -0.18,
+        "range_high": 4.07,
+        "sample_size": 18,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.01,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.04,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.2956,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.3293,
+        "range_high": 0.9206,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 13.04,
+        "unit": "mean_grid_pos",
+        "range_low": 11.85,
+        "range_high": 14.24,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0609,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0171,
+        "range_high": 0.1046,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.23,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 21,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.55,
+        "unit": "net_positions_gained",
+        "range_low": 0.15,
+        "range_high": 2.95,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.112,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.32,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.3747,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.152,
+        "range_high": 0.5974,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 14.55,
+        "unit": "mean_grid_pos",
+        "range_low": 13.08,
+        "range_high": 16.01,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0348,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0737,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.75,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.24,
+        "unit": "net_positions_gained",
+        "range_low": -0.97,
+        "range_high": 3.44,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.008,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.04,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.2122,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.4614,
+        "range_high": 0.037,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "starts": 22,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 13.32,
+        "unit": "mean_grid_pos",
+        "range_low": 11.84,
+        "range_high": 14.8,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0273,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0034,
+        "range_high": 0.0511,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.7,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 22,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.35,
+        "unit": "net_positions_gained",
+        "range_low": -0.39,
+        "range_high": 3.09,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.8876,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.5637,
+        "range_high": 2.3389,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico H\u00fclkenberg",
+      "starts": 22,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 12.27,
+        "unit": "mean_grid_pos",
+        "range_low": 11.15,
+        "range_high": 13.39,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0218,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0014,
+        "range_high": 0.0423,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.59,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 22,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.84,
+        "unit": "net_positions_gained",
+        "range_low": -0.48,
+        "range_high": 2.16,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.04,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.16,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.8876,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -2.3389,
+        "range_high": 0.5637,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.18,
+        "unit": "mean_grid_pos",
+        "range_low": 14.26,
+        "range_high": 16.1,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0191,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0021,
+        "range_high": 0.0361,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.59,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.85,
+        "unit": "net_positions_gained",
+        "range_low": -0.06,
+        "range_high": 3.76,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.032,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.08,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.1402,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.5298,
+        "range_high": 0.2493,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "starts": 18,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.28,
+        "unit": "mean_grid_pos",
+        "range_low": 14.33,
+        "range_high": 16.23,
+        "sample_size": 18,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0156,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0347,
+        "sample_size": 18,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.87,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 19,
+        "sample_size": 18,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.59,
+        "unit": "net_positions_gained",
+        "range_low": 0.32,
+        "range_high": 2.86,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.2122,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.037,
+        "range_high": 0.4614,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 18.22,
+        "unit": "mean_grid_pos",
+        "range_low": 16.94,
+        "range_high": 19.5,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0122,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0273,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.83,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 2.79,
+        "unit": "net_positions_gained",
+        "range_low": 0.68,
+        "range_high": 4.89,
+        "sample_size": 14,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.048,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.16,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.6088,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.0749,
+        "range_high": -0.1426,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "starts": 21,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 16.48,
+        "unit": "mean_grid_pos",
+        "range_low": 15.36,
+        "range_high": 17.59,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0095,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0247,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.63,
+        "unit": "finish_pos_std",
+        "range_low": 8,
+        "range_high": 21,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.93,
+        "unit": "net_positions_gained",
+        "range_low": -0.52,
+        "range_high": 2.38,
+        "sample_size": 15,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.008,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.04,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.1402,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.2493,
+        "range_high": 0.5298,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "ryo_hirakawa",
+      "driver_name": "Ryo Hirakawa",
+      "starts": 1,
+      "qualifying": {
+        "name": "qualifying",
+        "value": null,
+        "unit": "mean_grid_pos",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient data"
+      },
+      "race": {
+        "name": "race",
+        "value": null,
+        "unit": "normalised_pts_per_start",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient data"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": null,
+        "unit": "finish_pos_std",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient data"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": null,
+        "unit": "net_positions_gained",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient data"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": null,
+        "unit": "wet_normalised_pts",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 0,
+        "status": "Insufficient wet/mixed sessions"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": null,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 0,
+        "status": "Not enough data to compare (<15 shared starts)"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "starts": 3,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 14.67,
+        "unit": "mean_grid_pos",
+        "range_low": 11.82,
+        "range_high": 17.51,
+        "sample_size": 3,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0133,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0395,
+        "sample_size": 3,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.08,
+        "unit": "finish_pos_std",
+        "range_low": 10,
+        "range_high": 14,
+        "sample_size": 3,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 2.33,
+        "unit": "net_positions_gained",
+        "range_low": -0.28,
+        "range_high": 4.95,
+        "sample_size": 3,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": null,
+        "unit": "wet_normalised_pts",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient wet/mixed sessions"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": null,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 0,
+        "status": "Not enough data to compare (<15 shared starts)"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 20.05,
+        "unit": "mean_grid_pos",
+        "range_low": 19.23,
+        "range_high": 20.86,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.78,
+        "unit": "finish_pos_std",
+        "range_low": 12,
+        "range_high": 22,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 4.22,
+        "unit": "net_positions_gained",
+        "range_low": 2.66,
+        "range_high": 5.78,
+        "sample_size": 9,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.6088,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.1426,
+        "range_high": 1.0749,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "rafael_camara",
+      "driver_name": "Rafael Camara",
+      "starts": 4,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.75,
+        "unit": "mean_grid_pos",
+        "range_low": 13.58,
+        "range_high": 17.92,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.22,
+        "unit": "finish_pos_std",
+        "range_low": 15,
+        "range_high": 20,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -1.25,
+        "unit": "net_positions_gained",
+        "range_low": -6.58,
+        "range_high": 4.08,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": null,
+        "unit": "wet_normalised_pts",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 1,
+        "status": "Insufficient wet/mixed sessions"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": null,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 0,
+        "status": "Not enough data to compare (<15 shared starts)"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "perez",
+      "driver_name": "Sergio P\u00e9rez",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 20.17,
+        "unit": "mean_grid_pos",
+        "range_low": 19.61,
+        "range_high": 20.73,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.39,
+        "unit": "finish_pos_std",
+        "range_low": 14,
+        "range_high": 21,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 3.24,
+        "unit": "net_positions_gained",
+        "range_low": 2.06,
+        "range_high": 4.41,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 5,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.2164,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.5642,
+        "range_high": 0.1314,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "driver_id": "bottas",
+      "driver_name": "Valtteri Bottas",
+      "starts": 22,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 20.36,
+        "unit": "mean_grid_pos",
+        "range_low": 19.91,
+        "range_high": 20.82,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.27,
+        "unit": "finish_pos_std",
+        "range_low": 13,
+        "range_high": 22,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.27,
+        "unit": "net_positions_gained",
+        "range_low": -0.25,
+        "range_high": 2.79,
+        "sample_size": 11,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.2164,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.1314,
+        "range_high": 0.5642,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    }
+  ]
+}

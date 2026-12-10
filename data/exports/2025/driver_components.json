@@ -1,0 +1,1393 @@
+{
+  "season": 2025,
+  "era": "ground_effect_2022_2025",
+  "limit": "No overall driver rating; ratings are analytical results, not objective truth.",
+  "drivers": [
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "norris",
+      "driver_name": "Lando Norris",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 2.96,
+        "unit": "mean_grid_pos",
+        "range_low": 2.0,
+        "range_high": 3.91,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.6567,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.5275,
+        "range_high": 0.7858,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.75,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 18,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.67,
+        "unit": "net_positions_gained",
+        "range_low": -0.07,
+        "range_high": 1.4,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.6733,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 1.0,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.066,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.2118,
+        "range_high": 0.0798,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "max_verstappen",
+      "driver_name": "Max Verstappen",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 3.5,
+        "unit": "mean_grid_pos",
+        "range_low": 2.14,
+        "range_high": 4.86,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.6483,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.5187,
+        "range_high": 0.778,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.92,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 18,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.39,
+        "unit": "net_positions_gained",
+        "range_low": -1.22,
+        "range_high": 2.0,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.5867,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.4,
+        "range_high": 0.72,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -1.1741,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.997,
+        "range_high": -0.3512,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "piastri",
+      "driver_name": "Oscar Piastri",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 3.04,
+        "unit": "mean_grid_pos",
+        "range_low": 2.19,
+        "range_high": 3.9,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.635,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.5084,
+        "range_high": 0.7616,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.08,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.14,
+        "unit": "net_positions_gained",
+        "range_low": -0.92,
+        "range_high": 0.65,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.6267,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.08,
+        "range_high": 1.0,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.066,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.0798,
+        "range_high": 0.2118,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "russell",
+      "driver_name": "George Russell",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 4.38,
+        "unit": "mean_grid_pos",
+        "range_low": 3.38,
+        "range_high": 5.37,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.4817,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.383,
+        "range_high": 0.5804,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.5,
+        "unit": "finish_pos_std",
+        "range_low": 1,
+        "range_high": 11,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.17,
+        "unit": "net_positions_gained",
+        "range_low": -1.04,
+        "range_high": 0.71,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.6067,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.04,
+        "range_high": 1.0,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.6567,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.3147,
+        "range_high": 0.0014,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "leclerc",
+      "driver_name": "Charles Leclerc",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 5.46,
+        "unit": "mean_grid_pos",
+        "range_low": 4.3,
+        "range_high": 6.61,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.375,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.279,
+        "range_high": 0.471,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.86,
+        "unit": "finish_pos_std",
+        "range_low": 2,
+        "range_high": 19,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.43,
+        "unit": "net_positions_gained",
+        "range_low": -0.78,
+        "range_high": 1.64,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.2867,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.5369,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.1811,
+        "range_high": 0.1074,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "antonelli",
+      "driver_name": "Andrea Kimi Antonelli",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 8.58,
+        "unit": "mean_grid_pos",
+        "range_low": 6.6,
+        "range_high": 10.56,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.225,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.129,
+        "range_high": 0.321,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 5.89,
+        "unit": "finish_pos_std",
+        "range_low": 2,
+        "range_high": 19,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.4,
+        "unit": "net_positions_gained",
+        "range_low": -1.85,
+        "range_high": 2.65,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.3,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.6567,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.0014,
+        "range_high": 1.3147,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "hamilton",
+      "driver_name": "Lewis Hamilton",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 9.04,
+        "unit": "mean_grid_pos",
+        "range_low": 7.08,
+        "range_high": 11.0,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.225,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.1571,
+        "range_high": 0.2929,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.14,
+        "unit": "finish_pos_std",
+        "range_low": 4,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 2.52,
+        "unit": "net_positions_gained",
+        "range_low": 0.69,
+        "range_high": 4.36,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.2333,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.04,
+        "range_high": 0.48,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.5369,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.1074,
+        "range_high": 1.1811,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "albon",
+      "driver_name": "Alexander Albon",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 12.92,
+        "unit": "mean_grid_pos",
+        "range_low": 11.15,
+        "range_high": 14.69,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.1167,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0534,
+        "range_high": 0.18,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.63,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 3.25,
+        "unit": "net_positions_gained",
+        "range_low": 2.08,
+        "range_high": 4.42,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.2133,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.4,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.6454,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.1873,
+        "range_high": 1.478,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "sainz",
+      "driver_name": "Carlos Sainz",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 10.65,
+        "unit": "mean_grid_pos",
+        "range_low": 8.72,
+        "range_high": 12.58,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0939,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0189,
+        "range_high": 0.1689,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.74,
+        "unit": "finish_pos_std",
+        "range_low": 3,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.63,
+        "unit": "net_positions_gained",
+        "range_low": -0.88,
+        "range_high": 2.14,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0267,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.08,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.6454,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.478,
+        "range_high": 0.1873,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "alonso",
+      "driver_name": "Fernando Alonso",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 10.38,
+        "unit": "mean_grid_pos",
+        "range_low": 8.95,
+        "range_high": 11.8,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.085,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.035,
+        "range_high": 0.135,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.5,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 19,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.16,
+        "unit": "net_positions_gained",
+        "range_low": -1.39,
+        "range_high": 1.07,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0933,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.24,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.6881,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -1.0511,
+        "range_high": -0.325,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "hulkenberg",
+      "driver_name": "Nico H\u00fclkenberg",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.0,
+        "unit": "mean_grid_pos",
+        "range_low": 13.75,
+        "range_high": 16.25,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0887,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0256,
+        "range_high": 0.1518,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.83,
+        "unit": "finish_pos_std",
+        "range_low": 3,
+        "range_high": 20,
+        "sample_size": 22,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 3.65,
+        "unit": "net_positions_gained",
+        "range_low": 1.18,
+        "range_high": 6.12,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.1667,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.6,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.1672,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.6111,
+        "range_high": 0.2767,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "hadjar",
+      "driver_name": "Isack Hadjar",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 9.67,
+        "unit": "mean_grid_pos",
+        "range_low": 8.21,
+        "range_high": 11.12,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0833,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0233,
+        "range_high": 0.1434,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.58,
+        "unit": "finish_pos_std",
+        "range_low": 3,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -1.05,
+        "unit": "net_positions_gained",
+        "range_low": -2.94,
+        "range_high": 0.84,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.27,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.444,
+        "range_high": -0.096,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "bearman",
+      "driver_name": "Oliver Bearman",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 13.67,
+        "unit": "mean_grid_pos",
+        "range_low": 12.1,
+        "range_high": 15.23,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.065,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0138,
+        "range_high": 0.1162,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.18,
+        "unit": "finish_pos_std",
+        "range_low": 4,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 3.48,
+        "unit": "net_positions_gained",
+        "range_low": 1.64,
+        "range_high": 5.31,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0133,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.08,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.174,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.4254,
+        "range_high": 0.0775,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "lawson",
+      "driver_name": "Liam Lawson",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 12.54,
+        "unit": "mean_grid_pos",
+        "range_low": 10.66,
+        "range_high": 14.42,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0633,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0171,
+        "range_high": 0.1096,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.41,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.16,
+        "unit": "net_positions_gained",
+        "range_low": -1.77,
+        "range_high": 1.46,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0267,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.16,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.27,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.096,
+        "range_high": 0.444,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "ocon",
+      "driver_name": "Esteban Ocon",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.12,
+        "unit": "mean_grid_pos",
+        "range_low": 13.69,
+        "range_high": 16.56,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0567,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0153,
+        "range_high": 0.0981,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.95,
+        "unit": "finish_pos_std",
+        "range_low": 5,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 2.7,
+        "unit": "net_positions_gained",
+        "range_low": 1.29,
+        "range_high": 4.1,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0133,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.08,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.174,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.0775,
+        "range_high": 0.4254,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "stroll",
+      "driver_name": "Lance Stroll",
+      "starts": 23,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 16.04,
+        "unit": "mean_grid_pos",
+        "range_low": 14.51,
+        "range_high": 17.58,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0504,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0091,
+        "range_high": 0.0917,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.12,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 2.38,
+        "unit": "net_positions_gained",
+        "range_low": 0.47,
+        "range_high": 4.3,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0933,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.32,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.6881,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.325,
+        "range_high": 1.0511,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "tsunoda",
+      "driver_name": "Yuki Tsunoda",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 12.58,
+        "unit": "mean_grid_pos",
+        "range_low": 10.81,
+        "range_high": 14.35,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.035,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0029,
+        "range_high": 0.0671,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 3.34,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 19,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.65,
+        "unit": "net_positions_gained",
+        "range_low": -1.34,
+        "range_high": 2.65,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0067,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.04,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 1.1741,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.3512,
+        "range_high": 1.997,
+        "sample_size": 20,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "gasly",
+      "driver_name": "Pierre Gasly",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 13.42,
+        "unit": "mean_grid_pos",
+        "range_low": 11.62,
+        "range_high": 15.21,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0333,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0669,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.26,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 20,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": -0.52,
+        "unit": "net_positions_gained",
+        "range_low": -2.02,
+        "range_high": 0.97,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.06,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.32,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": -0.4193,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.7477,
+        "range_high": -0.0909,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "bortoleto",
+      "driver_name": "Gabriel Bortoleto",
+      "starts": 24,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 13.96,
+        "unit": "mean_grid_pos",
+        "range_low": 12.4,
+        "range_high": 15.52,
+        "sample_size": 23,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0317,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0007,
+        "range_high": 0.0626,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 4.06,
+        "unit": "finish_pos_std",
+        "range_low": 6,
+        "range_high": 20,
+        "sample_size": 24,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.42,
+        "unit": "net_positions_gained",
+        "range_low": -0.93,
+        "range_high": 1.77,
+        "sample_size": 19,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0133,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.08,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.1672,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": -0.2767,
+        "range_high": 0.6111,
+        "sample_size": 21,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "colapinto",
+      "driver_name": "Franco Colapinto",
+      "starts": 17,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 16.76,
+        "unit": "mean_grid_pos",
+        "range_low": 15.58,
+        "range_high": 17.95,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.38,
+        "unit": "finish_pos_std",
+        "range_low": 11,
+        "range_high": 20,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 0.41,
+        "unit": "net_positions_gained",
+        "range_low": -1.11,
+        "range_high": 1.93,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 3,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": 0.4193,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": 0.0909,
+        "range_high": 0.7477,
+        "sample_size": 17,
+        "status": "OK"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "driver_id": "doohan",
+      "driver_name": "Jack Doohan",
+      "starts": 6,
+      "qualifying": {
+        "name": "qualifying",
+        "value": 15.5,
+        "unit": "mean_grid_pos",
+        "range_low": 13.09,
+        "range_high": 17.91,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "race": {
+        "name": "race",
+        "value": 0.0,
+        "unit": "normalised_pts_per_start",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "consistency": {
+        "name": "consistency",
+        "value": 2.8,
+        "unit": "finish_pos_std",
+        "range_low": 13,
+        "range_high": 20,
+        "sample_size": 6,
+        "status": "OK"
+      },
+      "racecraft": {
+        "name": "racecraft",
+        "value": 1.5,
+        "unit": "net_positions_gained",
+        "range_low": -2.12,
+        "range_high": 5.12,
+        "sample_size": 4,
+        "status": "OK"
+      },
+      "wet_weather": {
+        "name": "wet_weather",
+        "value": 0.0,
+        "unit": "wet_normalised_pts",
+        "range_low": 0.0,
+        "range_high": 0.0,
+        "sample_size": 2,
+        "status": "OK"
+      },
+      "teammate_relative": {
+        "name": "teammate_relative",
+        "value": null,
+        "unit": "quali_gap_vs_teammate_sec",
+        "range_low": null,
+        "range_high": null,
+        "sample_size": 0,
+        "status": "Not enough data to compare (<15 shared starts)"
+      },
+      "limits": [
+        "No overall driver rating is produced.",
+        "Ratings are analytical results, not objective truth.",
+        "Qualifying, race, consistency, and racecraft reflect combined car + driver outcomes unless teammate-relative."
+      ]
+    }
+  ]
+}

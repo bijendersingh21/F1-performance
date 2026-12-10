@@ -1,0 +1,54 @@
+[
+  {
+    "season": 2025,
+    "era": "ground_effect_2022_2025",
+    "supplier_name": "Mercedes",
+    "teams_count": 4,
+    "total_gp_points": 1403.0,
+    "points_share": 0.5788,
+    "avg_points_per_team": 350.75,
+    "car_starts": 190,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2025,
+    "era": "ground_effect_2022_2025",
+    "supplier_name": "Honda RBPT",
+    "teams_count": 2,
+    "total_gp_points": 498.0,
+    "points_share": 0.2054,
+    "avg_points_per_team": 249.0,
+    "car_starts": 96,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2025,
+    "era": "ground_effect_2022_2025",
+    "supplier_name": "Ferrari",
+    "teams_count": 3,
+    "total_gp_points": 503.0,
+    "points_share": 0.2075,
+    "avg_points_per_team": 167.67,
+    "car_starts": 143,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2025,
+    "era": "ground_effect_2022_2025",
+    "supplier_name": "Renault",
+    "teams_count": 1,
+    "total_gp_points": 20.0,
+    "points_share": 0.0083,
+    "avg_points_per_team": 20.0,
+    "car_starts": 47,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  }
+]

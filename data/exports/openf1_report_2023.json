@@ -1,0 +1,789 @@
+{
+  "year": 2023,
+  "era": "ground_effect_2022_2025",
+  "sessions_analyzed": 16,
+  "overtake_calibration": {
+    "on_track_passes_matched": 0,
+    "pit_passes_filtered": 0,
+    "calibrated_tau_sec": null
+  },
+  "pit_benchmarks": [
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Austin",
+      "clean_stops_count": 36,
+      "median_pit_loss_sec": 24.35,
+      "undercut_attempts": 2,
+      "undercut_successes": 0,
+      "undercut_success_rate": 0.0,
+      "overcut_attempts": 6,
+      "overcut_successes": 1,
+      "overcut_success_rate": 0.1667,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Catalunya",
+      "clean_stops_count": 43,
+      "median_pit_loss_sec": 22.5,
+      "undercut_attempts": 3,
+      "undercut_successes": 3,
+      "undercut_success_rate": 1.0,
+      "overcut_attempts": 7,
+      "overcut_successes": 1,
+      "overcut_success_rate": 0.1429,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Hungaroring",
+      "clean_stops_count": 36,
+      "median_pit_loss_sec": 21.95,
+      "undercut_attempts": 3,
+      "undercut_successes": 2,
+      "undercut_success_rate": 0.6667,
+      "overcut_attempts": 4,
+      "overcut_successes": 1,
+      "overcut_success_rate": 0.25,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Interlagos",
+      "clean_stops_count": 33,
+      "median_pit_loss_sec": 23.8,
+      "undercut_attempts": 3,
+      "undercut_successes": 0,
+      "undercut_success_rate": 0.0,
+      "overcut_attempts": 6,
+      "overcut_successes": 0,
+      "overcut_success_rate": 0.0,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Las Vegas",
+      "clean_stops_count": 16,
+      "median_pit_loss_sec": 21.65,
+      "undercut_attempts": 7,
+      "undercut_successes": 3,
+      "undercut_success_rate": 0.4286,
+      "overcut_attempts": 3,
+      "overcut_successes": 0,
+      "overcut_success_rate": 0.0,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Lusail",
+      "clean_stops_count": 53,
+      "median_pit_loss_sec": 28.7,
+      "undercut_attempts": 4,
+      "undercut_successes": 0,
+      "undercut_success_rate": 0.0,
+      "overcut_attempts": 9,
+      "overcut_successes": 5,
+      "overcut_success_rate": 0.5556,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Mexico City",
+      "clean_stops_count": 17,
+      "median_pit_loss_sec": 22.8,
+      "undercut_attempts": 1,
+      "undercut_successes": 1,
+      "undercut_success_rate": 1.0,
+      "overcut_attempts": 3,
+      "overcut_successes": 1,
+      "overcut_success_rate": 0.3333,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Montreal",
+      "clean_stops_count": 24,
+      "median_pit_loss_sec": 23.95,
+      "undercut_attempts": 10,
+      "undercut_successes": 6,
+      "undercut_success_rate": 0.6,
+      "overcut_attempts": 5,
+      "overcut_successes": 3,
+      "overcut_success_rate": 0.6,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Monza",
+      "clean_stops_count": 25,
+      "median_pit_loss_sec": 24.5,
+      "undercut_attempts": 6,
+      "undercut_successes": 3,
+      "undercut_success_rate": 0.5,
+      "overcut_attempts": 5,
+      "overcut_successes": 0,
+      "overcut_success_rate": 0.0,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Silverstone",
+      "clean_stops_count": 19,
+      "median_pit_loss_sec": 28.8,
+      "undercut_attempts": 1,
+      "undercut_successes": 1,
+      "undercut_success_rate": 1.0,
+      "overcut_attempts": 0,
+      "overcut_successes": 0,
+      "overcut_success_rate": null,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Singapore",
+      "clean_stops_count": 8,
+      "median_pit_loss_sec": 30.2,
+      "undercut_attempts": 0,
+      "undercut_successes": 0,
+      "undercut_success_rate": null,
+      "overcut_attempts": 0,
+      "overcut_successes": 0,
+      "overcut_success_rate": null,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Spa-Francorchamps",
+      "clean_stops_count": 37,
+      "median_pit_loss_sec": 23.5,
+      "undercut_attempts": 17,
+      "undercut_successes": 13,
+      "undercut_success_rate": 0.7647,
+      "overcut_attempts": 13,
+      "overcut_successes": 2,
+      "overcut_success_rate": 0.1538,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Spielberg",
+      "clean_stops_count": 33,
+      "median_pit_loss_sec": 22.0,
+      "undercut_attempts": 5,
+      "undercut_successes": 2,
+      "undercut_success_rate": 0.4,
+      "overcut_attempts": 3,
+      "overcut_successes": 1,
+      "overcut_success_rate": 0.3333,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Suzuka",
+      "clean_stops_count": 35,
+      "median_pit_loss_sec": 24.0,
+      "undercut_attempts": 5,
+      "undercut_successes": 4,
+      "undercut_success_rate": 0.8,
+      "overcut_attempts": 3,
+      "overcut_successes": 0,
+      "overcut_success_rate": 0.0,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Yas Marina Circuit",
+      "clean_stops_count": 37,
+      "median_pit_loss_sec": 21.8,
+      "undercut_attempts": 12,
+      "undercut_successes": 3,
+      "undercut_success_rate": 0.25,
+      "overcut_attempts": 4,
+      "overcut_successes": 0,
+      "overcut_success_rate": 0.0,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    },
+    {
+      "era": "ground_effect_2022_2025",
+      "circuit_short_name": "Zandvoort",
+      "clean_stops_count": 80,
+      "median_pit_loss_sec": 20.55,
+      "undercut_attempts": 12,
+      "undercut_successes": 9,
+      "undercut_success_rate": 0.75,
+      "overcut_attempts": 17,
+      "overcut_successes": 2,
+      "overcut_success_rate": 0.1176,
+      "limit_note": "Few attempts per circuit give wide ranges; SC/VSC/red-flag stops excluded."
+    }
+  ],
+  "tyre_benchmarks": [
+    {
+      "circuit_short_name": "Austin",
+      "compound": "HARD",
+      "stints_count": 21,
+      "median_slope_sec_per_lap": 0.0106,
+      "min_slope": -0.1247,
+      "max_slope": 1.4623,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Austin",
+      "compound": "MEDIUM",
+      "stints_count": 33,
+      "median_slope_sec_per_lap": -0.0142,
+      "min_slope": -0.6659,
+      "max_slope": 0.9267,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Austin",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": 0.4356,
+      "min_slope": 0.4356,
+      "max_slope": 0.4356,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Baku",
+      "compound": "HARD",
+      "stints_count": 21,
+      "median_slope_sec_per_lap": -0.0633,
+      "min_slope": -0.8641,
+      "max_slope": -0.0293,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Baku",
+      "compound": "MEDIUM",
+      "stints_count": 18,
+      "median_slope_sec_per_lap": -0.3763,
+      "min_slope": -1.5093,
+      "max_slope": 0.1592,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Catalunya",
+      "compound": "HARD",
+      "stints_count": 22,
+      "median_slope_sec_per_lap": 0.0181,
+      "min_slope": -0.0281,
+      "max_slope": 0.1432,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Catalunya",
+      "compound": "MEDIUM",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": 0.0128,
+      "min_slope": -0.1122,
+      "max_slope": 0.141,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Catalunya",
+      "compound": "SOFT",
+      "stints_count": 22,
+      "median_slope_sec_per_lap": -0.1195,
+      "min_slope": -0.8736,
+      "max_slope": 0.1269,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Hungaroring",
+      "compound": "HARD",
+      "stints_count": 28,
+      "median_slope_sec_per_lap": 0.0239,
+      "min_slope": -0.152,
+      "max_slope": 0.1566,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "stints_count": 23,
+      "median_slope_sec_per_lap": -0.0901,
+      "min_slope": -1.2965,
+      "max_slope": 0.0494,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Hungaroring",
+      "compound": "SOFT",
+      "stints_count": 3,
+      "median_slope_sec_per_lap": -0.7718,
+      "min_slope": -0.8388,
+      "max_slope": -0.2118,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Interlagos",
+      "compound": "MEDIUM",
+      "stints_count": 15,
+      "median_slope_sec_per_lap": 0.0197,
+      "min_slope": -0.0139,
+      "max_slope": 0.1586,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Interlagos",
+      "compound": "SOFT",
+      "stints_count": 35,
+      "median_slope_sec_per_lap": 0.0047,
+      "min_slope": -0.2008,
+      "max_slope": 0.0869,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Jeddah",
+      "compound": "HARD",
+      "stints_count": 19,
+      "median_slope_sec_per_lap": -0.0866,
+      "min_slope": -0.1963,
+      "max_slope": 2.8559,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Jeddah",
+      "compound": "MEDIUM",
+      "stints_count": 20,
+      "median_slope_sec_per_lap": -0.1035,
+      "min_slope": -0.5236,
+      "max_slope": -0.0109,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Jeddah",
+      "compound": "SOFT",
+      "stints_count": 2,
+      "median_slope_sec_per_lap": -0.0665,
+      "min_slope": -0.2066,
+      "max_slope": 0.0736,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Las Vegas",
+      "compound": "HARD",
+      "stints_count": 29,
+      "median_slope_sec_per_lap": -0.1081,
+      "min_slope": -0.3702,
+      "max_slope": 0.0325,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Las Vegas",
+      "compound": "MEDIUM",
+      "stints_count": 15,
+      "median_slope_sec_per_lap": -0.1639,
+      "min_slope": -0.4917,
+      "max_slope": 0.1159,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Lusail",
+      "compound": "HARD",
+      "stints_count": 25,
+      "median_slope_sec_per_lap": -0.029,
+      "min_slope": -0.3524,
+      "max_slope": 0.0852,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Lusail",
+      "compound": "MEDIUM",
+      "stints_count": 38,
+      "median_slope_sec_per_lap": -0.1259,
+      "min_slope": -0.4712,
+      "max_slope": 0.1294,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Lusail",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -0.0416,
+      "min_slope": -0.0416,
+      "max_slope": -0.0416,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Melbourne",
+      "compound": "HARD",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": -0.0816,
+      "min_slope": -0.1133,
+      "max_slope": 0.3131,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Melbourne",
+      "compound": "MEDIUM",
+      "stints_count": 2,
+      "median_slope_sec_per_lap": -0.0706,
+      "min_slope": -0.0849,
+      "max_slope": -0.0563,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Melbourne",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -0.1276,
+      "min_slope": -0.1276,
+      "max_slope": -0.1276,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Mexico City",
+      "compound": "HARD",
+      "stints_count": 22,
+      "median_slope_sec_per_lap": 0.0113,
+      "min_slope": -0.152,
+      "max_slope": 0.6149,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Mexico City",
+      "compound": "MEDIUM",
+      "stints_count": 24,
+      "median_slope_sec_per_lap": -0.0358,
+      "min_slope": -0.9186,
+      "max_slope": 0.0554,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Mexico City",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -0.6709,
+      "min_slope": -0.6709,
+      "max_slope": -0.6709,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Miami",
+      "compound": "HARD",
+      "stints_count": 20,
+      "median_slope_sec_per_lap": -0.0353,
+      "min_slope": -0.0788,
+      "max_slope": -0.0021,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Miami",
+      "compound": "MEDIUM",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": -0.0444,
+      "min_slope": -0.1276,
+      "max_slope": 0.0531,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Miami",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -1.3901,
+      "min_slope": -1.3901,
+      "max_slope": -1.3901,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monte Carlo",
+      "compound": "HARD",
+      "stints_count": 15,
+      "median_slope_sec_per_lap": -0.0005,
+      "min_slope": -0.1241,
+      "max_slope": 0.1968,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monte Carlo",
+      "compound": "INTERMEDIATE",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": -0.9506,
+      "min_slope": -1.0394,
+      "max_slope": 0.88,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monte Carlo",
+      "compound": "MEDIUM",
+      "stints_count": 12,
+      "median_slope_sec_per_lap": -0.0051,
+      "min_slope": -2.2568,
+      "max_slope": 0.8112,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monte Carlo",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": 0.1503,
+      "min_slope": 0.1503,
+      "max_slope": 0.1503,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monte Carlo",
+      "compound": "WET",
+      "stints_count": 3,
+      "median_slope_sec_per_lap": -0.4287,
+      "min_slope": -0.6132,
+      "max_slope": -0.0589,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Montreal",
+      "compound": "HARD",
+      "stints_count": 28,
+      "median_slope_sec_per_lap": -0.0109,
+      "min_slope": -0.1027,
+      "max_slope": 0.0248,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Montreal",
+      "compound": "MEDIUM",
+      "stints_count": 21,
+      "median_slope_sec_per_lap": -0.0967,
+      "min_slope": -0.4974,
+      "max_slope": 0.0133,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Montreal",
+      "compound": "SOFT",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -0.0438,
+      "min_slope": -0.0438,
+      "max_slope": -0.0438,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monza",
+      "compound": "HARD",
+      "stints_count": 19,
+      "median_slope_sec_per_lap": 0.0198,
+      "min_slope": -0.414,
+      "max_slope": 0.0737,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Monza",
+      "compound": "MEDIUM",
+      "stints_count": 25,
+      "median_slope_sec_per_lap": -0.0213,
+      "min_slope": -0.69,
+      "max_slope": 0.08,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Sakhir",
+      "compound": "HARD",
+      "stints_count": 33,
+      "median_slope_sec_per_lap": 0.0857,
+      "min_slope": -0.1715,
+      "max_slope": 0.4343,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Sakhir",
+      "compound": "MEDIUM",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": 0.3112,
+      "min_slope": 0.3112,
+      "max_slope": 0.3112,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Sakhir",
+      "compound": "SOFT",
+      "stints_count": 33,
+      "median_slope_sec_per_lap": 0.0663,
+      "min_slope": -0.3319,
+      "max_slope": 0.2173,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Silverstone",
+      "compound": "HARD",
+      "stints_count": 8,
+      "median_slope_sec_per_lap": -0.0558,
+      "min_slope": -1.1537,
+      "max_slope": 0.0811,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Silverstone",
+      "compound": "MEDIUM",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": -0.0858,
+      "min_slope": -0.1802,
+      "max_slope": -0.0384,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Silverstone",
+      "compound": "SOFT",
+      "stints_count": 17,
+      "median_slope_sec_per_lap": -0.0419,
+      "min_slope": -0.6445,
+      "max_slope": 0.3912,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Singapore",
+      "compound": "HARD",
+      "stints_count": 18,
+      "median_slope_sec_per_lap": -0.0479,
+      "min_slope": -0.0823,
+      "max_slope": 0.0731,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Singapore",
+      "compound": "MEDIUM",
+      "stints_count": 21,
+      "median_slope_sec_per_lap": -0.1594,
+      "min_slope": -0.2831,
+      "max_slope": 0.2201,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Singapore",
+      "compound": "SOFT",
+      "stints_count": 3,
+      "median_slope_sec_per_lap": 0.0387,
+      "min_slope": -0.1159,
+      "max_slope": 0.1116,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Spa-Francorchamps",
+      "compound": "HARD",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": 0.2651,
+      "min_slope": 0.2651,
+      "max_slope": 0.2651,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Spa-Francorchamps",
+      "compound": "MEDIUM",
+      "stints_count": 25,
+      "median_slope_sec_per_lap": 0.082,
+      "min_slope": -0.5795,
+      "max_slope": 0.487,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Spa-Francorchamps",
+      "compound": "SOFT",
+      "stints_count": 26,
+      "median_slope_sec_per_lap": 0.0119,
+      "min_slope": -1.2966,
+      "max_slope": 0.2774,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Spielberg",
+      "compound": "HARD",
+      "stints_count": 29,
+      "median_slope_sec_per_lap": 0.0283,
+      "min_slope": -0.0688,
+      "max_slope": 0.2611,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Spielberg",
+      "compound": "MEDIUM",
+      "stints_count": 29,
+      "median_slope_sec_per_lap": 0.0146,
+      "min_slope": -0.1603,
+      "max_slope": 0.0847,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Suzuka",
+      "compound": "HARD",
+      "stints_count": 23,
+      "median_slope_sec_per_lap": 0.0603,
+      "min_slope": -0.0528,
+      "max_slope": 0.1579,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Suzuka",
+      "compound": "MEDIUM",
+      "stints_count": 19,
+      "median_slope_sec_per_lap": 0.0468,
+      "min_slope": -0.1511,
+      "max_slope": 0.7959,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Suzuka",
+      "compound": "SOFT",
+      "stints_count": 3,
+      "median_slope_sec_per_lap": 0.0484,
+      "min_slope": -0.1459,
+      "max_slope": 0.3802,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Yas Marina Circuit",
+      "compound": "HARD",
+      "stints_count": 36,
+      "median_slope_sec_per_lap": -0.0048,
+      "min_slope": -0.1107,
+      "max_slope": 0.1388,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Yas Marina Circuit",
+      "compound": "MEDIUM",
+      "stints_count": 19,
+      "median_slope_sec_per_lap": -0.1372,
+      "min_slope": -1.4605,
+      "max_slope": 0.1178,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Zandvoort",
+      "compound": "HARD",
+      "stints_count": 1,
+      "median_slope_sec_per_lap": -0.0994,
+      "min_slope": -0.0994,
+      "max_slope": -0.0994,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Zandvoort",
+      "compound": "INTERMEDIATE",
+      "stints_count": 28,
+      "median_slope_sec_per_lap": -1.0888,
+      "min_slope": -1.9932,
+      "max_slope": 0.4245,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Zandvoort",
+      "compound": "MEDIUM",
+      "stints_count": 8,
+      "median_slope_sec_per_lap": -0.0308,
+      "min_slope": -0.2859,
+      "max_slope": 0.0272,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    },
+    {
+      "circuit_short_name": "Zandvoort",
+      "compound": "SOFT",
+      "stints_count": 31,
+      "median_slope_sec_per_lap": -0.0293,
+      "min_slope": -2.3453,
+      "max_slope": 0.0984,
+      "limit_note": "No fuel correction yet (2022 onward)."
+    }
+  ]
+}

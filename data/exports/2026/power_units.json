@@ -1,0 +1,67 @@
+[
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "supplier_name": "Mercedes",
+    "teams_count": 4,
+    "total_gp_points": 1204.0,
+    "points_share": 0.5183,
+    "avg_points_per_team": 301.0,
+    "car_starts": 179,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "supplier_name": "Red Bull Ford",
+    "teams_count": 2,
+    "total_gp_points": 573.0,
+    "points_share": 0.2467,
+    "avg_points_per_team": 286.5,
+    "car_starts": 91,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "supplier_name": "Ferrari",
+    "teams_count": 3,
+    "total_gp_points": 512.0,
+    "points_share": 0.2204,
+    "avg_points_per_team": 170.67,
+    "car_starts": 137,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "supplier_name": "Audi",
+    "teams_count": 1,
+    "total_gp_points": 27.0,
+    "points_share": 0.0116,
+    "avg_points_per_team": 27.0,
+    "car_starts": 44,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  },
+  {
+    "season": 2026,
+    "era": "regs_2026",
+    "supplier_name": "Honda",
+    "teams_count": 1,
+    "total_gp_points": 7.0,
+    "points_share": 0.003,
+    "avg_points_per_team": 7.0,
+    "car_starts": 46,
+    "mechanical_retirements": 0,
+    "mechanical_retirements_per_start": 0.0,
+    "limit_note": "Results by supplier, not engine quality. Chassis and engine effects are combined."
+  }
+]

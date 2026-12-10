@@ -1,0 +1,202 @@
+[
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "red_bull",
+    "constructor_name": "Red Bull",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.7348,
+    "race_pace_score": 0.8606,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "ferrari",
+    "constructor_name": "Ferrari",
+    "races_entered": 22,
+    "car_starts": 42,
+    "quali_pace_score": 0.7915,
+    "race_pace_score": 0.7093,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 1,
+    "reliability_rate": 0.9762,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "mercedes",
+    "constructor_name": "Mercedes",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.7173,
+    "race_pace_score": 0.697,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "aston_martin",
+    "constructor_name": "Aston Martin",
+    "races_entered": 22,
+    "car_starts": 42,
+    "quali_pace_score": 0.5229,
+    "race_pace_score": 0.572,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "mclaren",
+    "constructor_name": "McLaren",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.5709,
+    "race_pace_score": 0.5539,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "alpine",
+    "constructor_name": "Alpine F1 Team",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.469,
+    "race_pace_score": 0.432,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "alphatauri",
+    "constructor_name": "AlphaTauri",
+    "races_entered": 22,
+    "car_starts": 43,
+    "quali_pace_score": 0.3023,
+    "race_pace_score": 0.3425,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "alfa",
+    "constructor_name": "Alfa Romeo",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.2841,
+    "race_pace_score": 0.3085,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "williams",
+    "constructor_name": "Williams",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.2665,
+    "race_pace_score": 0.3044,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  },
+  {
+    "season": 2023,
+    "era": "ground_effect_2022_2025",
+    "constructor_id": "haas",
+    "constructor_name": "Haas F1 Team",
+    "races_entered": 22,
+    "car_starts": 44,
+    "quali_pace_score": 0.3475,
+    "race_pace_score": 0.2598,
+    "wet_quali_pace_score": null,
+    "wet_race_pace_score": null,
+    "wet_races_count": 0,
+    "mechanical_dnfs": 0,
+    "reliability_rate": 1.0,
+    "limits": [
+      "Era-isolated (ground_effect_2022_2025). Positions hide the size of time gaps.",
+      "Dry sessions feed main score (weight 1.0); mixed sessions get lower weight (0.5); wet sessions shown separately.",
+      "Mechanical retirements are excluded from race pace and tracked separately in reliability."
+    ]
+  }
+]

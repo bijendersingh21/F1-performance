@@ -1,0 +1,241 @@
+{
+  "generated_at": "2026-12-10T05:53:53.303720+00:00",
+  "seasons": [
+    {
+      "season": 2022,
+      "era": "ground_effect_2022_2025",
+      "is_in_progress": false,
+      "races_count": 22,
+      "sprint_weekends_count": 3,
+      "drivers_count": 22,
+      "constructors_count": 10
+    },
+    {
+      "season": 2023,
+      "era": "ground_effect_2022_2025",
+      "is_in_progress": false,
+      "races_count": 22,
+      "sprint_weekends_count": 6,
+      "drivers_count": 22,
+      "constructors_count": 10
+    },
+    {
+      "season": 2024,
+      "era": "ground_effect_2022_2025",
+      "is_in_progress": false,
+      "races_count": 24,
+      "sprint_weekends_count": 6,
+      "drivers_count": 24,
+      "constructors_count": 10
+    },
+    {
+      "season": 2025,
+      "era": "ground_effect_2022_2025",
+      "is_in_progress": false,
+      "races_count": 24,
+      "sprint_weekends_count": 6,
+      "drivers_count": 21,
+      "constructors_count": 10
+    },
+    {
+      "season": 2026,
+      "era": "regs_2026",
+      "is_in_progress": true,
+      "races_count": 23,
+      "sprint_weekends_count": 6,
+      "drivers_count": 25,
+      "constructors_count": 11
+    }
+  ],
+  "circuits": [
+    {
+      "circuit_id": "albert_park",
+      "name": "Albert Park Grand Prix Circuit",
+      "locality": "Melbourne",
+      "country": "Australia",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "imola",
+      "name": "Autodromo Enzo e Dino Ferrari",
+      "locality": "Imola",
+      "country": "Italy",
+      "races_hosted": 3
+    },
+    {
+      "circuit_id": "monza",
+      "name": "Autodromo Nazionale di Monza",
+      "locality": "Monza",
+      "country": "Italy",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "rodriguez",
+      "name": "Aut\u00f3dromo Hermanos Rodr\u00edguez",
+      "locality": "Mexico City",
+      "country": "Mexico",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "interlagos",
+      "name": "Aut\u00f3dromo Jos\u00e9 Carlos Pace",
+      "locality": "S\u00e3o Paulo",
+      "country": "Brazil",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "bahrain",
+      "name": "Bahrain International Circuit",
+      "locality": "Sakhir",
+      "country": "Bahrain",
+      "races_hosted": 4
+    },
+    {
+      "circuit_id": "baku",
+      "name": "Baku City Circuit",
+      "locality": "Baku",
+      "country": "Azerbaijan",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "villeneuve",
+      "name": "Circuit Gilles Villeneuve",
+      "locality": "Montreal",
+      "country": "Canada",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "zandvoort",
+      "name": "Circuit Park Zandvoort",
+      "locality": "Zandvoort",
+      "country": "Netherlands",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "ricard",
+      "name": "Circuit Paul Ricard",
+      "locality": "Le Castellet",
+      "country": "France",
+      "races_hosted": 1
+    },
+    {
+      "circuit_id": "catalunya",
+      "name": "Circuit de Barcelona-Catalunya",
+      "locality": "Barcelona",
+      "country": "Spain",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "monaco",
+      "name": "Circuit de Monaco",
+      "locality": "Monte Carlo",
+      "country": "Monaco",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "spa",
+      "name": "Circuit de Spa-Francorchamps",
+      "locality": "Spa",
+      "country": "Belgium",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "americas",
+      "name": "Circuit of the Americas",
+      "locality": "Austin",
+      "country": "USA",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "hungaroring",
+      "name": "Hungaroring",
+      "locality": "Budapest",
+      "country": "Hungary",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "jeddah",
+      "name": "Jeddah Corniche Circuit",
+      "locality": "Jeddah",
+      "country": "Saudi Arabia",
+      "races_hosted": 4
+    },
+    {
+      "circuit_id": "vegas",
+      "name": "Las Vegas Strip Street Circuit",
+      "locality": "Las Vegas",
+      "country": "USA",
+      "races_hosted": 4
+    },
+    {
+      "circuit_id": "losail",
+      "name": "Lusail International Circuit",
+      "locality": "Lusail",
+      "country": "Qatar",
+      "races_hosted": 4
+    },
+    {
+      "circuit_id": "madring",
+      "name": "Madring",
+      "locality": "Madrid",
+      "country": "Spain",
+      "races_hosted": 1
+    },
+    {
+      "circuit_id": "marina_bay",
+      "name": "Marina Bay Street Circuit",
+      "locality": "Marina Bay",
+      "country": "Singapore",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "miami",
+      "name": "Miami International Autodrome",
+      "locality": "Miami",
+      "country": "USA",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "red_bull_ring",
+      "name": "Red Bull Ring",
+      "locality": "Spielberg",
+      "country": "Austria",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "sepang",
+      "name": "Sepang International Circuit",
+      "locality": "Kuala Lumpur",
+      "country": "Malaysia",
+      "races_hosted": 1
+    },
+    {
+      "circuit_id": "shanghai",
+      "name": "Shanghai International Circuit",
+      "locality": "Shanghai",
+      "country": "China",
+      "races_hosted": 3
+    },
+    {
+      "circuit_id": "silverstone",
+      "name": "Silverstone Circuit",
+      "locality": "Silverstone",
+      "country": "UK",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "suzuka",
+      "name": "Suzuka Circuit",
+      "locality": "Suzuka",
+      "country": "Japan",
+      "races_hosted": 5
+    },
+    {
+      "circuit_id": "yas_marina",
+      "name": "Yas Marina Circuit",
+      "locality": "Abu Dhabi",
+      "country": "UAE",
+      "races_hosted": 5
+    }
+  ]
+}
