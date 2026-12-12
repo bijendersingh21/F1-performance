@@ -197,7 +197,6 @@ pytest
 - Results and timing data come from Jolpica (licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)) and OpenF1. Both are unofficial services.
 - Rights to publish the data publicly are being verified before any public deployment. Until then, this project is for personal and portfolio use.
 - No official Formula 1, FIA or team logos, photographs or footage are used.
-- Code licence: TODO (choose one, for example MIT).
 
 ## Author
 
